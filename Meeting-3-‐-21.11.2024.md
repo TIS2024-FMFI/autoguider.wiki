@@ -23,6 +23,7 @@ SRS have been approved by the client, we can advance to the next phase
 • Find date to meet team principal
 
 ACTIONS
+
 • Development of a detailed specification of external interfaces 
 
 
