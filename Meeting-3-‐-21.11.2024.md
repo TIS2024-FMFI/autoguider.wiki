@@ -26,6 +26,5 @@ ACTIONS
 
 • Development of a detailed specification of external interfaces 
 
-
-
+• Contact with team principal and Pavel Petrovic
 
